@@ -1,3 +1,4 @@
+##I.TRONG SHELLCODE CÓ "H" 
 1. Vì sao byte 0x48 ('H') hay xuất hiện?
 
 Trên x86-64, mặc định các lệnh thao tác với thanh ghi 32-bit (eax, edi, esp...). Muốn dùng thanh ghi 64-bit (rax, rdi, rsp...) hoặc một số kiểu toán hạng đặc biệt (như mov qword ptr, sub rsp, imm32...), CPU cần một prefix REX.W = 0x48 đứng trước opcode để báo "operand size = 64-bit".
